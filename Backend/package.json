@@ -1,0 +1,28 @@
+{
+  "name": "librarystore",
+  "version": "1.0.0",
+  "description": "mern project courser collection information",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sachinyadavsk/librarystore.git"
+  },
+  "author": "Sachin kumar ram",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Sachinyadavsk/librarystore/issues"
+  },
+  "homepage": "https://github.com/Sachinyadavsk/librarystore#readme",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "mongoose": "^8.18.0",
+    "nodemon": "^3.1.10"
+  }
+}

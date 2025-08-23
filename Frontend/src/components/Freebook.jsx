@@ -1,13 +1,27 @@
-import React from 'react'
+import { React, useState, useEffect } from 'react';
 import Slider from "react-slick";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
-import list from '../../public/list.json'
 import Cards from './Cards';
+import axios from "axios";
 
 
 const Freebook = () => {
-    const filterData = list.filter((data) => data.category === "Free");
+     const [labery, setLabery] = useState([]);
+  useEffect(() => {
+    const getstore = async () => {
+      try {
+        const res = await axios.get("http://localhost:4001/store");
+        console.log(res.data);
+        setLabery(res.data);
+
+} catch (error) {
+  console.log(error);
+}
+    }
+getstore();
+  }, []);
+    const filterData = labery.filter((data) => data.category === "Free");
     var settings = {
         dots: true,
         infinite: false,
